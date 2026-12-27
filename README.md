@@ -13,7 +13,7 @@ This is an alpha. It is not made or approved by RNZ.
 
 ## How to use it
 
-Install it, and turn it on in the control panel under *Music → Radio → Providers*.
+Install it, and turn it on in the control panel under *Library → Radio → Providers*.
 
 ## You turn it on yourself
 
