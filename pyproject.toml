@@ -1,0 +1,47 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ovos-radio-provider-rnz"
+version = "0.1.0a1"
+description = "RNZ for ovos-skill-radio: RNZ National and RNZ Concert from New Zealand, with their programmes about a week ahead. Off until you have read RNZ's terms and turn it on."
+readme = "README.md"
+license = {text = "Apache-2.0"}
+authors = [{name = "emkay-voice"}]
+maintainers = [{name = "Andreas Lorensen"}]
+requires-python = ">=3.10"
+keywords = ["ovos", "openvoiceos", "radio", "radio guide", "rnz", "radio new zealand", "new zealand", "emkay"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "License :: OSI Approved :: Apache Software License",
+    "Intended Audience :: End Users/Desktop",
+    "Programming Language :: Python :: 3",
+    "Topic :: Multimedia :: Sound/Audio",
+    "Topic :: Multimedia :: Sound/Audio :: Speech",
+]
+dependencies = [
+    "ovos-skill-radio>=0.1.0a7",
+    "tzdata",
+]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.urls]
+Homepage = "https://github.com/emkay-voice/ovos-radio-provider-rnz"
+Issues = "https://github.com/emkay-voice/ovos-radio-provider-rnz/issues"
+Emkay = "https://github.com/emkay-voice/emkay"
+Icon = "https://raw.githubusercontent.com/emkay-voice/ovos-radio-provider-rnz/main/icon.png"
+
+[project.entry-points."ovos.radio.provider"]
+rnz = "ovos_radio_provider_rnz:RNZProvider"
+
+[tool.setuptools]
+packages = ["ovos_radio_provider_rnz"]
+
+[tool.setuptools.package-dir]
+ovos_radio_provider_rnz = ""
+
+[tool.setuptools.package-data]
+ovos_radio_provider_rnz = ["*.json", "*.png", "*.svg"]
