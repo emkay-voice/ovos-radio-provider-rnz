@@ -1,0 +1,20 @@
+{
+ "skill_id": "ovos-radio-provider-rnz.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-radio-provider-rnz",
+ "package_name": "ovos-radio-provider-rnz",
+ "pip_spec": "ovos-radio-provider-rnz",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "RNZ",
+ "description": "RNZ National och RNZ Concert från Nya Zeeland, med deras program.",
+ "examples": [
+  "spela RNZ National",
+  "vad är det på RNZ National"
+ ],
+ "tags": [
+  "emkay",
+  "radio",
+  "radio guide"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-radio-provider-rnz/main/icon.png"
+}
