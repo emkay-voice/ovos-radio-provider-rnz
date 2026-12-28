@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ovos-radio-provider-rnz"
-version = "0.1.0a1"
-description = "RNZ for ovos-skill-radio: RNZ National and RNZ Concert from New Zealand, with their programmes about a week ahead. Off until you have read RNZ's terms and turn it on."
+version = "0.1.0a2"
+description = "RNZ for Emkay and OpenVoiceOS: RNZ National and RNZ Concert from New Zealand, with their programmes about a week ahead. Off until you have read RNZ's terms and turn it on."
 readme = "README.md"
 license = {text = "Apache-2.0"}
 authors = [{name = "emkay-voice"}]
@@ -21,7 +21,7 @@ classifiers = [
     "Topic :: Multimedia :: Sound/Audio :: Speech",
 ]
 dependencies = [
-    "ovos-skill-radio>=0.1.0a7",
+    "ovos-media-provider-radio>=0.1.0a1",
     "tzdata",
 ]
 

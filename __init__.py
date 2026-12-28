@@ -12,7 +12,7 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 
-"""Radio New Zealand for ovos-skill-radio: RNZ National and RNZ Concert with their programmes, about a week ahead.
+"""Radio New Zealand for ovos-media-provider-radio: RNZ National and RNZ Concert with their programmes, about a week ahead.
 
 RNZ publishes its programme schedules as XML, one file a day and station, under Creative Commons BY-ND 3.0 New Zealand, and
 lets software use them when the information isn't changed and Radio New Zealand Limited is credited with a link. So titles and
@@ -27,7 +27,7 @@ import time
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-from ovos_skill_radio.provider import Programme, RadioProvider, Station, fetch
+from ovos_media_provider_radio.provider import Programme, RadioProvider, Station, fetch
 
 GUIDE = "https://www.rnz.co.nz/{station}/schedules/{day:%Y%m%d}.xml"
 STREAM = "https://rnz.streamguys1.com/{station}/{station}/playlist.m3u8"        # as on rnz.co.nz/national
